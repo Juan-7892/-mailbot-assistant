@@ -12,7 +12,11 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
-
+/**
+ * Servlet encargado de gestionar el inicio de sesión.
+ * Verifica las credenciales del usuario y permite el acceso
+ * a la aplicación cuando los datos son correctos.
+ */
 @WebServlet("/LoginServlet")
 public class LoginServlet extends HttpServlet {
 

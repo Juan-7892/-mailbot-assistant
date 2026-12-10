@@ -10,7 +10,11 @@ import jakarta.servlet.http.HttpSession;
 
 import java.io.IOException;
 import java.util.Locale;
-
+/**
+ * Servlet encargado de gestionar las cuentas de correo electrónico.
+ * Procesa las solicitudes relacionadas con el registro,
+ * consulta y administración de las cuentas del usuario.
+ */
 @WebServlet("/CuentaCorreoServlet")
 public class CuentaCorreoServlet extends HttpServlet {
 

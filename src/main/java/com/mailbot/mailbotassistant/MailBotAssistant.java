@@ -1,5 +1,9 @@
 package com.mailbot.mailbotassistant;
-
+/**
+ * Clase principal de configuración de la aplicación MailBotAssistant.
+ * Centraliza los elementos necesarios para el funcionamiento
+ * del proyecto.
+ */
 import java.sql.Connection;
 
 public class MailBotAssistant {

@@ -1,6 +1,10 @@
 
 package com.mailbot.mailbotassistant;
-
+/**
+ * Representa a un usuario de MailBotAssistant.
+ * Contiene la información personal y los datos necesarios
+ * para identificar y gestionar su cuenta en el sistema.
+ */
 public class Usuario {
 
     private int idUsuario;

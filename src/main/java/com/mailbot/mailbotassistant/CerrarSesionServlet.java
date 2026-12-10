@@ -9,7 +9,10 @@ import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 
 import java.io.IOException;
-
+/**
+ * Servlet encargado de cerrar la sesión del usuario.
+ * Invalida la sesión activa y redirige al formulario de inicio de sesión.
+ */
 @WebServlet("/CerrarSesionServlet")
 public class CerrarSesionServlet extends HttpServlet {
 

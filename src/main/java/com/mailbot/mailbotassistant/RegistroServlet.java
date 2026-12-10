@@ -11,7 +11,11 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
-
+/**
+ * Servlet encargado de gestionar el registro de usuarios.
+ * Recibe los datos del formulario, procesa la solicitud
+ * y registra la información del nuevo usuario.
+ */
 @WebServlet("/RegistroServlet")
 public class RegistroServlet extends HttpServlet {
 

@@ -1,6 +1,10 @@
 
 package com.mailbot.mailbotassistant;
-
+/**
+ * Clase de prueba para verificar el funcionamiento de UsuarioDAO.
+ * Permite insertar un usuario de prueba y mostrar el resultado
+ * de la operación en la consola.
+ */
 public class PruebaUsuarioDAO {
 
     public static void main(String[] args) {

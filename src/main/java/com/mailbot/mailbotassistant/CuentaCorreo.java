@@ -1,6 +1,11 @@
 
 package com.mailbot.mailbotassistant;
 
+/**
+ * Representa una cuenta de correo electrónico asociada a un usuario.
+ * Almacena los datos de conexión, servidores IMAP y SMTP,
+ * autenticación y estado de la cuenta.
+ */
 public class CuentaCorreo {
 
     private int idCuenta;
